@@ -1,0 +1,12 @@
+{
+    "88": {
+        "name": "vicoril",
+        "price": 25.0,
+        "quantity": 2
+    },
+    "23": {
+        "name": "vicks",
+        "price": 40.0,
+        "quantity": 1
+    }
+}
